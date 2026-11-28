@@ -26,5 +26,4 @@ My background is DevOps and cloud. I'm now focused on AI infrastructure: model s
 
 ### 🏅 Certifications
 KCSA · KCNA · AWS AI Practitioner · AWS Cloud Practitioner
-- ⚡ Fun fact: ...
--->
+
