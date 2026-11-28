@@ -17,13 +17,6 @@ My background is DevOps and cloud. I'm now focused on AI infrastructure: model s
 
 **AI infrastructure:** vLLM · Ollama · NVIDIA GPUs · DCGM · LLM evaluation
 
-### 📊 Featured results
-| Project | Result |
-|---|---|
-| LLM load testing on a T4 | ~X users at p95 TTFT < 1 s |
-| Prefix-aware LLM router | +Y% prefix cache hit rate vs round-robin |
-| SRE capstone | SLO burn-rate alerting + chaos game day + postmortem |
-
 ### 🏅 Certifications
 KCSA · KCNA · AWS AI Practitioner · AWS Cloud Practitioner
 
